@@ -14,6 +14,19 @@ supporting both single-interference and multi-interference scenarios.
   labels, receiver context, and dense captions.
 - JSR-stratified test set generation.
 
+## Dataset download
+
+[GIVLM Dataset v1.0](https://github.com/newplayerzhl/GIVLM-VLM-Enabled-GNSS-Interference-Perception-and-Understanding/releases/tag/v1.0.0) contains 30,000 STFT spectrograms with structured labels and dense captions. Each ZIP can be used independently.
+
+| Scenes | Samples | Download |
+| --- | ---: | --- |
+| Single-source interference and interference-free scenes | 15,000 | [GIVLM-Single.zip](https://github.com/newplayerzhl/GIVLM-VLM-Enabled-GNSS-Interference-Perception-and-Understanding/releases/download/v1.0.0/GIVLM-Single.zip) |
+| Two or three interference sources | 15,000 | [GIVLM-Multi.zip](https://github.com/newplayerzhl/GIVLM-VLM-Enabled-GNSS-Interference-Perception-and-Understanding/releases/download/v1.0.0/GIVLM-Multi.zip) |
+
+Extract the archive and set `splitRoot` in the example below to the extracted `single/` or `multi/` folder. Image paths in both JSONL files are relative to that folder.
+
+## Generate the dataset
+
 | Split | MATLAB script | Output |
 | --- | --- | --- |
 | Single-interference training | `GNSS_interference_main.m` | `generated/train_single/` |
